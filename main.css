@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+.posts {
+    width: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 15;
+    justify-content: end;
+
+}
+.post {
+    color: aliceblue;
+    padding: 15px;
+      background: #18221f;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
